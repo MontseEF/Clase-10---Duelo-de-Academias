@@ -4,253 +4,200 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Duelo de academias</title>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+
     <link rel="stylesheet" href="styles.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header>
       <h1>Duelo de academias</h1>
-      <nav>
+
+      <nav aria-label="Menú de navegación">
         <ul>
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#versus">Versus</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
-      <section id="Inicio">
-        <h2>Bienvenido al duelo de academias</h2>
-        <p>
-          Aquí podrás comparar las mejores academias y elegir la que más se
-          adapte a tus necesidades.
-        </p>
-      </section>
     </header>
 
+    <!-- MAIN -->
     <main>
-      <h2>Microsoft Learn vs Google Cloud</h2>
+      <!-- SECCIÓN INICIO -->
+      <section id="inicio">
+        <div class="container">
+          <h2>Bienvenido al duelo de academias</h2>
+          <p>
+            Aquí podrás comparar las mejores academias y elegir la que más se
+            adapte a tus necesidades.
+          </p>
+        </div>
+      </section>
 
-      <h3>Rutas de aprendizaje</h3>
+      <!-- SECCIÓN VERSUS -->
       <section id="versus">
-        <table>
-          <thead>
-            <th>Microsoft Learn</th>
-            <th>Google Cloud</th>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <ul>
-                  <li>
-                    Learn permite explorar módulos, rutas de aprendizaje y
-                    cursos para distintos roles (“administrador”,
-                    “desarrollador”, “data analyst”, etc).
-                  </li>
+        <div class="container">
+          <h2>Microsoft Learn vs Google Cloud</h2>
 
-                  <li>
-                    Es auto-ritmo (“self-paced”), con posibilidad de “learn by
-                    doing”.
-                  </li>
-                  <li>
-                    Cobertura: productos Microsoft (Azure, Microsoft 365, Power
-                    Platform, etc).
-                  </li>
-                  <li>
-                    Ventaja: Claridad en roles, buen punto de partida para
-                    quienes inician con ecosistema Microsoft.
-                  </li>
-                </ul>
-              </td>
+          <!-- BLOQUE 1 -->
+          <div class="subbloque">
+            <h3>Rutas de aprendizaje</h3>
+            <div class="tabla-comparativa">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Microsoft Learn</th>
+                    <th>Google Cloud</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <ul>
+                        <li>Learn permite explorar módulos, rutas de aprendizaje y cursos.</li>
+                        <li>Es auto-ritmo (“self-paced”).</li>
+                        <li>Cobertura: Azure, Microsoft 365, Power Platform.</li>
+                        <li>Ventaja: claridad en roles.</li>
+                      </ul>
+                    </td>
+                    <td>
+                      <ul>
+                        <li>Skills Boost ofrece rutas por roles y experiencia.</li>
+                        <li>Incluye laboratorios prácticos.</li>
+                        <li>Cobertura: Compute Engine, BigQuery, Kubernetes.</li>
+                        <li>Ventaja: enfoque práctico.</li>
+                      </ul>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
 
-              <td>
-                <ul>
-                  <li>
-                    Google Cloud Skills Boost ofrece rutas de aprendizaje
-                    estructuradas por roles y niveles de experiencia.
-                  </li>
-                  <li>
-                    Incluye laboratorios prácticos y desafíos para aplicar
-                    conocimientos.
-                  </li>
-                  <li>
-                    Cobertura: productos Google Cloud (Compute Engine, BigQuery,
-                    Kubernetes Engine, etc).
-                  </li>
-                  <li>
-                    Ventaja: Fuerte enfoque en habilidades prácticas y
-                    preparación para certificaciones.
-                  </li>
-                </ul>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+          <!-- BLOQUE 2 -->
+          <div class="subbloque">
+            <h3>Certificaciones destacadas</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Microsoft Learn</th>
+                  <th>Google Cloud</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <ul>
+                      <li>Certificaciones globalmente reconocidas.</li>
+                      <li>Ejemplos: AZ-900, Administrator Associate.</li>
+                      <li>Costos: US $100-104 aprox.</li>
+                    </ul>
 
-        <h3>Certificaciones destacadas</h3>
-        <table>
-          <thead>
-            <th>Microsoft Learn</th>
-            <th>Google Cloud</th>
-          </thead>
+                    <div class="imagenes">
+                      <img src="assets/azure_ia_fundamentals.png" alt="insignia_azure_fundamentals" />
+                      <img src="assets/insignia_azure_fundamentals" alt="insignia_azure_fundamentals" />
+                    </div>
+                  </td>
 
-          <tbody>
-            <tr>
-              <td>
-                <ul>
-                  <li>
-                    Microsoft ofrece certificaciones que son reconocidas
-                    globalmente.
-                  </li>
-                  <li>
-                    Algunos ejemplos: Azure Fundamentals (AZ-900), Azure
-                    Administrator Associate, Security Engineer, etc.
-                  </li>
-                  <li>
-                    Costo aproximado: según fuentes, los exámenes de Microsoft
-                    Office/elementales cuestan ~US $100-104 en EE.UU. para
-                    niveles de oficina.
-                  </li>
-                </ul>
-                <img
-                  src="assets/azure_ia_fundamentals.png"
-                  alt="insignia Azure IA Fundamentals"
-                  width="100"
-                />
-                <img
-                  src="assets/insignia_azure_fundamentals"
-                  alt="insignia Azure Fundamentals"
-                  width="100"
-                />
-              </td>
+                  <td>
+                    <ul>
+                      <li>Niveles: Foundational, Associate, Professional.</li>
+                      <li>Ejemplo: Professional Cloud Architect.</li>
+                      <li>Costos: US $99 a $200.</li>
+                    </ul>
 
-              <td>
-                <ul>
-                  <li>
-                    Google Cloud distingue niveles: Foundational, Associate,
-                    Professional.
-                  </li>
-                  <li>
-                    Algunos ejemplos: Google Cloud Certified – Professional
-                    Cloud Architect (nivel profesional).
-                  </li>
-                  <li>
-                    Costos: según varias fuentes, los exámenes oscilan entre US
-                    $99 (nivel Foundational) hasta US $200 (nivel Professional)
-                    más impuestos.
-                  </li>
-                  <li>
-                    Validez: por ejemplo, nivel Associate se informa válido por
-                    3 años, Professional por 2 años.
-                  </li>
-                </ul>
-                <img
-                  src="assets/insignia_cloud_architect.png"
-                  alt="insignia Cloud Architect"
-                  width="100"
-                />
-                <img
-                  src="assets/insignia_digital_leader.png"
-                  alt="insignia Digital Leader"
-                  width="100"
-                />
-              </td>
-            </tr>
-          </tbody>
-        </table>
+                    <div class="imagenes">
+                      <img src="assets/insignia_cloud_architect.png" alt="" />
+                      <img src="assets/insignia_digital_leader.png" alt="" />
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-        <h3>Modelo de costos</h3>
+          <!-- BLOQUE 3 -->
+          <div class="subbloque">
+            <h3>Modelo de costos</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Microsoft Learn</th>
+                  <th>Google Cloud</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <ul>
+                      <li>La mayoría del contenido es gratuito.</li>
+                      <li>Laboratorios gratis dentro de módulos.</li>
+                      <li>Eventos ofrecen cupones gratuitos.</li>
+                    </ul>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Muchos recursos gratuitos.</li>
+                      <li>Algunos laboratorios requieren suscripción.</li>
+                      <li>Google ofrece créditos promocionales.</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-        <table>
-          <thead>
-            <th>Microsoft Learn</th>
-            <th>Google Cloud</th>
-          </thead>
+          <!-- BLOQUE 4 -->
+          <div class="subbloque">
+            <h3>Recursos educativos</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Microsoft Learn</th>
+                  <th>Google Cloud</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <ul>
+                      <li>Módulos interactivos paso a paso.</li>
+                      <li>Documentación técnica detallada.</li>
+                      <li>Laboratorios prácticos.</li>
+                    </ul>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Hands-on Labs reales.</li>
+                      <li>Skill badges digitales.</li>
+                      <li>Videos y webinars.</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
-          <tbody>
-            <tr>
-              <td>
-                <ul>
-                  <li>
-                    100% gratuito en la mayoría de los módulos, rutas, cursos y
-                    documentación.
-                  </li>
-                  <li>
-                    Los laboratorios interactivos (sandbox Azure) suelen ser
-                    gratis dentro de los módulos.
-                  </li>
-                  <li>
-                    Cursos oficiales con instructor → precio variable según
-                    partner.
-                  </li>
-                  <li>
-                    Eventos como Microsoft Virtual Training Days a veces ofrecen
-                    cupones gratuitos para presentar el examen.
-                  </li>
-                </ul>
-              </td>
-              <td>
-                <ul>
-                  <li>
-                    Google Cloud Skills Boost ofrece muchos recursos gratuitos,
-                    pero algunos laboratorios y rutas de aprendizaje pueden
-                    requerir suscripción.
-                  </li>
-                  <li>
-                    Google Cloud Training ofrece cursos oficiales con instructor
-                    → precio variable según partner.
-                  </li>
-                  <li>
-                    Google ocasionalmente ofrece créditos promocionales para
-                    exámenes de certificación.
-                  </li>
-                  <li>Planes institucionales para empresas</li>
-                </ul>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <h3>Recursos educativos</h3>
-
-        <table>
-          <thead>
-            <th>Microsoft Learn</th>
-            <th>Google Cloud</th>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <ul>
-                  <li>Módulos interactivos paso a paso</li>
-                  <li>Documentación técnica detallada</li>
-                  <li>Laboratorios prácticos (sandbox Azure)</li>
-                </ul>
-              </td>
-              <td>
-                <ul>
-                  <li>Hands-on Labs (entorno real de Google Cloud)</li>
-                  <li>Skill badges digitales al terminar una ruta</li>
-                  <li>Videos tutoriales y webinars</li>
-                </ul>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+        </div>
       </section>
     </main>
-    <footer>
-      <section id="contacto">
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+      <div class="container">
         <h2>Contacto</h2>
-        <p>Para más información, contáctanos en: contacto@prueba.cl</p>
-        <p>
-          Todos los derechos resevados | Creado por Montserrat Espinoza Flores
-        </p>
-      </section>
+        <p>Para más información: contacto@prueba.cl</p>
+        <p>Todos los derechos reservados | Montserrat Espinoza Flores</p>
+      </div>
     </footer>
   </body>
 </html>

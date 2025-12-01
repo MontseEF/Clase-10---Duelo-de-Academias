@@ -1,3 +1,125 @@
-header{
-    font-family: 'DM Serif Text', serif; padding: 32px; align-content: center;
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #dce8fe;
+  color: #1f2d40;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* TITULOS */
+h1 {
+  font-family: 'DM Serif Text', serif;
+  font-size: 3rem;
+  font-style: italic;
+  font-weight: 400;
+  color: #dce8fe;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: #dce8fe;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* CONTENEDOR */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* HEADER */
+header {
+  background-color: #101927;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+}
+
+/* FOOTER */
+footer {
+  background-color: #101927;
+  color: #dce8fe;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+}
+
+/* TABLAS */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #f8fdff;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+thead th {
+  background-color: #8db8f4;
+  padding: 1rem;
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+th, td {
+  vertical-align: top;
+  text-align: left;
+  padding: 1rem;
+  width: 50%;
+}
+
+td ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* IMÁGENES LADO A LADO */
+td .imagenes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+td .imagenes img {
+  width: 110px;
+  height: auto;
+  display: block;
 }
